@@ -1,17 +1,3 @@
-// ==UserScript==
-// @name         下载iLearning课件
-// @namespace    http://tampermonkey.net/
-// @version      2025-12-15
-// @description  try to take over the world!
-// @author       Doo YY（d00615252)
-// @match        https://ilearning.huawei.com/course/*/*
-// @icon         https://www.google.com/s2/favicons?sz=64&domain=tampermonkey.net
-// @grant        none
-// @require https://raw.githubusercontent.com/eligrey/FileSaver.js/refs/heads/master/dist/FileSaver.min.js
-// @require https://raw.githubusercontent.com/Stuk/jszip/refs/heads/main/dist/jszip.min.js
-// @run-at      document-end
-// @noframes 
-
 // ==/UserScript==
 
 (function() {
